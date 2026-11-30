@@ -34,8 +34,11 @@
     },
     "OWNER": {
       "status": "approved",
-      "max_devices": 1,
-      "expiry_date": "2069-11-30"
+      "max_devices": 5,
+      "expiry_date": "2069-11-30",
+      "hwid": [
+        "eab9c7acfe7f2b42"
+      ]
     }
   }
 }
