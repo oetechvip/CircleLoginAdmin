@@ -4,7 +4,7 @@
     "subtitle": "Salin ID perangkat & kirim ke Admin",
     "admin_url": "https://wa.me/+6281258668851",
     "banner_url": "https://lh3.googleusercontent.com/pw/AP1GczO1q9auzfa5HzGPTibXx2yJ05Lj3uqo4a4tsxkMeTb3_CxiPSzfYqMkCcKL22fExYYO8HnZkzRIskWgN5Wm8SapFH-_3O3YLyOeHEgJoo7XrWjvj_h2Wlsk7dDFSyYQK-da8MZuuvRapIFprsYzPZe9=w1079-h1079-s-no-gm?authuser=0",
-    "maintenance": false,
+    "maintenance": true,
     "banned_devices": [
       "hacker_hwid_1",
       "spammer_hwid_2"
