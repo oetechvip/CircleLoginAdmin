@@ -40,6 +40,14 @@
         "eab9c7acfe7f2b42",
         "f031ed6baa116c8f"
       ]
+    },
+    "NONTONKUY-SAIBA": {
+      "status": "approved",
+      "max_devices": 1,
+      "expiry_date": "2027-01-06",
+      "hwid": [
+        "747356477790ecee"
+      ]
     }
   }
 }
