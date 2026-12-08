@@ -44,6 +44,14 @@
       "hwid": [
         "747356477790ecee"
       ]
+    },
+    "UMMA-FMBLITE": {
+      "status": "approved",
+      "max_devices": 1,
+      "expiry_date": "2026-12-29",
+      "hwid": [
+        "9157f30242fadd3b"
+      ]
     }
   }
 }
