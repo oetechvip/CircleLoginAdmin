@@ -27,11 +27,6 @@
         "3afb1c8b255d8f76,22a01fca5590cf2f"
       ]
     },
-    "UMMA-0001": {
-      "status": "approved",
-      "max_devices": 1,
-      "expiry_date": "2026-12-29"
-    },
     "OWNER": {
       "status": "approved",
       "max_devices": 5,
